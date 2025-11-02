@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B+ Tree Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/leader-line-new@1.1.9/leader-line.min.js"></script>
+</head>
+<body>
+    <h1>B+ Tree Insertion</h1>
+    <div id="controls">
+        <div id="order-control">
+            <label for="order">Order (n):</label>
+            <input type="number" id="order" value="4" min="3">
+        </div>
+        <div id="single-insert">
+            <input type="number" id="value" placeholder="Enter a value">
+            <button id="insert">Insert</button>
+            <button id="delete">Delete</button>
+        </div>
+        <div id="list-insert">
+            <textarea id="value-list" placeholder="Enter comma-separated values"></textarea>
+            <button id="next">Next</button>
+            <button id="prev">Previous Step</button>
+            <button id="reset">Reset</button>
+        </div>
+    </div>
+    <div id="tree-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
